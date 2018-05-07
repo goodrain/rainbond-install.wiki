@@ -13,3 +13,15 @@ ip可以为内网或公网ip。
 
 如果使用阿里云或者腾讯云等云服务商产品，推荐使用云服务商提供的镜像加速。
 默认使用docker-cn进行镜像加速
+
+## 如何配置自定义
+
+```
+git clone -b dev https://github.com/goodrain/rainbond-install.git
+cd rainbond-install
+# 编辑此文件即可 install/pillar/custom.sls
+domain: www.example.com
+registry-mirrors: https://registry.docker-cn.com
+# 安装
+./setup.sh install
+```

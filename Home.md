@@ -7,6 +7,7 @@ Welcome to the rainbond-install wiki!
 - [自定义配置项](https://github.com/goodrain/rainbond-install/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E9%85%8D%E7%BD%AE(Custom-configuration))
 - [日志相关](https://github.com/goodrain/rainbond-install/wiki/%E4%BA%91%E5%B8%AE%E7%9B%B8%E5%85%B3%E6%97%A5%E5%BF%97)
 - [安装帮助](https://github.com/goodrain/rainbond-install/wiki/%E5%AE%89%E8%A3%85%E5%B8%AE%E5%8A%A9)
+- [使用帮助](https://github.com/goodrain/rainbond-install/wiki/%E4%BD%BF%E7%94%A8%E5%B8%AE%E5%8A%A9)
 - [Troubleshooting](https://github.com/goodrain/rainbond-install/wiki/Troubleshooting)
 
 ## Misc

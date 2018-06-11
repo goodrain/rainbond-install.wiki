@@ -11,4 +11,4 @@ Welcome to the rainbond-install wiki!
 - [Troubleshooting](https://github.com/goodrain/rainbond-install/wiki/Troubleshooting)
 
 ## Misc
-- [分支/Branch](https://github.com/goodrain/rainbond-install/wiki/branchs)
+- [分支/Branch](https://github.com/goodrain/rainbond-install/wiki/branch)
